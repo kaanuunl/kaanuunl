@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 230" width="480" height="230" role="img" aria-label="Most used languages">
+  <title>Most used languages</title>
+  <style>
+    .sf { font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes pop { from { opacity: 0; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; transform: none !important; } }
+  </style>
+  <text class="sf" x="24" y="38" font-size="20" font-weight="700" letter-spacing="-0.4" fill="#E6EDF3"
+    style="opacity:0;animation:rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.15s forwards">Most used languages</text>
+  <g style="opacity:0;animation:rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.35s forwards">
+    <text class="sf" x="24" y="74" font-size="15" font-weight="500" fill="#E6EDF3">TypeScript</text>
+    <rect x="150" y="65" width="230" height="6" rx="3" fill="#21262D" />
+    <rect x="150" y="65" width="92.3" height="6" rx="3" fill="#C9D1D9"
+      style="transform-origin:150px 0;transform:scaleX(0);animation:grow 1.2s cubic-bezier(0.22, 1, 0.36, 1) 0.50s forwards" />
+    <text class="sf" x="456" y="74" font-size="14" text-anchor="end" fill="#8B949E">40.1%</text>
+  </g>
+  <g style="opacity:0;animation:rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.43s forwards">
+    <text class="sf" x="24" y="99" font-size="15" font-weight="500" fill="#E6EDF3">C++</text>
+    <rect x="150" y="90" width="230" height="6" rx="3" fill="#21262D" />
+    <rect x="150" y="90" width="61.8" height="6" rx="3" fill="#C9D1D9"
+      style="transform-origin:150px 0;transform:scaleX(0);animation:grow 1.2s cubic-bezier(0.22, 1, 0.36, 1) 0.58s forwards" />
+    <text class="sf" x="456" y="99" font-size="14" text-anchor="end" fill="#8B949E">26.9%</text>
+  </g>
+  <g style="opacity:0;animation:rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.51s forwards">
+    <text class="sf" x="24" y="124" font-size="15" font-weight="500" fill="#E6EDF3">JavaScript</text>
+    <rect x="150" y="115" width="230" height="6" rx="3" fill="#21262D" />
+    <rect x="150" y="115" width="32.2" height="6" rx="3" fill="#C9D1D9"
+      style="transform-origin:150px 0;transform:scaleX(0);animation:grow 1.2s cubic-bezier(0.22, 1, 0.36, 1) 0.66s forwards" />
+    <text class="sf" x="456" y="124" font-size="14" text-anchor="end" fill="#8B949E">14.0%</text>
+  </g>
+  <g style="opacity:0;animation:rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.59s forwards">
+    <text class="sf" x="24" y="149" font-size="15" font-weight="500" fill="#E6EDF3">HTML</text>
+    <rect x="150" y="140" width="230" height="6" rx="3" fill="#21262D" />
+    <rect x="150" y="140" width="11.1" height="6" rx="3" fill="#C9D1D9"
+      style="transform-origin:150px 0;transform:scaleX(0);animation:grow 1.2s cubic-bezier(0.22, 1, 0.36, 1) 0.74s forwards" />
+    <text class="sf" x="456" y="149" font-size="14" text-anchor="end" fill="#8B949E">4.8%</text>
+  </g>
+  <g style="opacity:0;animation:rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.67s forwards">
+    <text class="sf" x="24" y="174" font-size="15" font-weight="500" fill="#E6EDF3">Python</text>
+    <rect x="150" y="165" width="230" height="6" rx="3" fill="#21262D" />
+    <rect x="150" y="165" width="8.4" height="6" rx="3" fill="#C9D1D9"
+      style="transform-origin:150px 0;transform:scaleX(0);animation:grow 1.2s cubic-bezier(0.22, 1, 0.36, 1) 0.82s forwards" />
+    <text class="sf" x="456" y="174" font-size="14" text-anchor="end" fill="#8B949E">3.6%</text>
+  </g>
+  <g style="opacity:0;animation:rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.75s forwards">
+    <text class="sf" x="24" y="199" font-size="15" font-weight="500" fill="#E6EDF3">Dart</text>
+    <rect x="150" y="190" width="230" height="6" rx="3" fill="#21262D" />
+    <rect x="150" y="190" width="7.4" height="6" rx="3" fill="#C9D1D9"
+      style="transform-origin:150px 0;transform:scaleX(0);animation:grow 1.2s cubic-bezier(0.22, 1, 0.36, 1) 0.90s forwards" />
+    <text class="sf" x="456" y="199" font-size="14" text-anchor="end" fill="#8B949E">3.2%</text>
+  </g>
+</svg>
