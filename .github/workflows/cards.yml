@@ -1,0 +1,37 @@
+name: Refresh profile cards
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/build_cards.py
+      - name: Publish the cards to the output branch
+        # The cards live on a separate "output" branch, so main only holds
+        # the owner's own commits.
+        run: |
+          cards="$RUNNER_TEMP/cards"
+          mkdir -p "$cards"
+          cp assets/languages-*.svg assets/contributions-*.svg assets/quotes-*.svg "$cards/"
+          git reset --hard -q
+          git switch --orphan output
+          cp "$cards"/*.svg .
+          git config user.name "kaanuunl"
+          git config user.email "316633996+kaanuunl@users.noreply.github.com"
+          git add *.svg
+          git commit -q -m "Refresh profile cards"
+          git push -f origin output

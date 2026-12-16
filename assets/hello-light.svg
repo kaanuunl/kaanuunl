@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280" role="img" aria-label="Hi, I'm Kaan">
+  <title>Hi, I'm Kaan</title>
+  <defs>
+    <linearGradient id="sheen" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="700" y2="0" spreadMethod="reflect">
+      <stop offset="0" stop-color="#6E6E73" />
+      <stop offset="0.5" stop-color="#1D1D1F" />
+      <stop offset="1" stop-color="#6E6E73" />
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="800 0" dur="9s" repeatCount="indefinite" />
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-80%" width="180%" height="260%"><feGaussianBlur stdDeviation="30" /></filter>
+  </defs>
+  <style>
+    .sf { font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .hello { font-size: 34px; font-weight: 500; letter-spacing: 0.2px; fill: #6e6e73; opacity: 0;
+      animation: rise 1.1s cubic-bezier(0.22, 1, 0.36, 1) 0.15s forwards; }
+    .name { font-size: 148px; font-weight: 700; letter-spacing: -5px; opacity: 0;
+      animation: rise 1.3s cubic-bezier(0.22, 1, 0.36, 1) 0.45s forwards; }
+    .line { opacity: 0; transform-origin: 500px 262px; transform: scaleX(0);
+      animation: draw 1.2s cubic-bezier(0.22, 1, 0.36, 1) 1.1s forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes draw { to { opacity: 1; transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) {
+      .hello, .name, .line { animation: none; opacity: 1; transform: none; }
+      .halo { animation: none; opacity: 0.0; }
+    }
+  </style>
+  <text class="sf hello" x="500" y="66" text-anchor="middle">Hi, I'm</text>
+  <text class="sf name" x="500" y="222" text-anchor="middle" fill="url(#sheen)">Kaan</text>
+  <rect class="line" x="440" y="260" width="120" height="3" rx="1.5" fill="url(#sheen)" />
+</svg>
