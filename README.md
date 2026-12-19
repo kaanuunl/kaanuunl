@@ -99,6 +99,16 @@
 | [**BrewApp**](https://github.com/kaanuunl/BrewApp) | A practical companion for brewing better coffee at home | Flutter, Dart |
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/h-opensource-dark.svg" />
+  <img src="assets/h-opensource-light.svg" width="100%" alt="Open source" />
+</picture>
+
+| Project | Contribution | Merged |
+| --- | --- | --- |
+| [**VeryGoodOpenSource/very_good_cli**](https://github.com/VeryGoodOpenSource/very_good_cli) | [Document web-only apps and web builds for the Core template](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1881) | Dec 2026 |
+| [**mxsm/rocketmq-rust**](https://github.com/mxsm/rocketmq-rust) | [Clarify when `copied_read_slice` accepts a short slice](https://github.com/mxsm/rocketmq-rust/pull/15195) | Dec 2026 |
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-analytics-dark.svg" />
   <img src="assets/h-analytics-light.svg" width="100%" alt="GitHub analytics" />
 </picture>
