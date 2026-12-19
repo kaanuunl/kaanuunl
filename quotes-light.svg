@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 150" width="820" height="150" role="img" aria-label="Developer quotes">
+  <title>Developer quotes</title>
+  <style>
+    .sf { font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    @keyframes q0 {
+      0%, 0.000% { opacity: 0; transform: translateY(8px); }
+      2.222%, 14.444% { opacity: 1; transform: translateY(0); }
+      16.667%, 100% { opacity: 0; transform: translateY(-8px); }
+    }
+    .q0 { opacity: 0; animation: q0 36s linear infinite; }
+    @keyframes q1 {
+      0%, 16.667% { opacity: 0; transform: translateY(8px); }
+      18.889%, 31.111% { opacity: 1; transform: translateY(0); }
+      33.333%, 100% { opacity: 0; transform: translateY(-8px); }
+    }
+    .q1 { opacity: 0; animation: q1 36s linear infinite; }
+    @keyframes q2 {
+      0%, 33.333% { opacity: 0; transform: translateY(8px); }
+      35.556%, 47.778% { opacity: 1; transform: translateY(0); }
+      50.000%, 100% { opacity: 0; transform: translateY(-8px); }
+    }
+    .q2 { opacity: 0; animation: q2 36s linear infinite; }
+    @keyframes q3 {
+      0%, 50.000% { opacity: 0; transform: translateY(8px); }
+      52.222%, 64.444% { opacity: 1; transform: translateY(0); }
+      66.667%, 100% { opacity: 0; transform: translateY(-8px); }
+    }
+    .q3 { opacity: 0; animation: q3 36s linear infinite; }
+    @keyframes q4 {
+      0%, 66.667% { opacity: 0; transform: translateY(8px); }
+      68.889%, 81.111% { opacity: 1; transform: translateY(0); }
+      83.333%, 100% { opacity: 0; transform: translateY(-8px); }
+    }
+    .q4 { opacity: 0; animation: q4 36s linear infinite; }
+    @keyframes q5 {
+      0%, 83.333% { opacity: 0; transform: translateY(8px); }
+      85.556%, 97.778% { opacity: 1; transform: translateY(0); }
+      100.000%, 100% { opacity: 0; transform: translateY(-8px); }
+    }
+    .q5 { opacity: 0; animation: q5 36s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .q0 { animation: none; opacity: 1; } }
+  </style>
+  <g class="q0"><text class="sf" x="410" y="62" font-size="22" font-weight="600" letter-spacing="-0.3" text-anchor="middle" fill="#1D1D1F">“Talk is cheap. Show me the code.”</text><text class="sf" x="410" y="100" font-size="15" text-anchor="middle" fill="#6E6E73">— Linus Torvalds</text></g><g class="q1"><text class="sf" x="410" y="62" font-size="22" font-weight="600" letter-spacing="-0.3" text-anchor="middle" fill="#1D1D1F">“Simplicity is prerequisite for reliability.”</text><text class="sf" x="410" y="100" font-size="15" text-anchor="middle" fill="#6E6E73">— Edsger W. Dijkstra</text></g><g class="q2"><text class="sf" x="410" y="50" font-size="22" font-weight="600" letter-spacing="-0.3" text-anchor="middle" fill="#1D1D1F">“Design is not just what it looks like and feels</text><text class="sf" x="410" y="80" font-size="22" font-weight="600" letter-spacing="-0.3" text-anchor="middle" fill="#1D1D1F">like. Design is how it works.”</text><text class="sf" x="410" y="118" font-size="15" text-anchor="middle" fill="#6E6E73">— Steve Jobs</text></g><g class="q3"><text class="sf" x="410" y="62" font-size="22" font-weight="600" letter-spacing="-0.3" text-anchor="middle" fill="#1D1D1F">“First, solve the problem. Then, write the code.”</text><text class="sf" x="410" y="100" font-size="15" text-anchor="middle" fill="#6E6E73">— John Johnson</text></g><g class="q4"><text class="sf" x="410" y="62" font-size="22" font-weight="600" letter-spacing="-0.3" text-anchor="middle" fill="#1D1D1F">“Make it work, make it right, make it fast.”</text><text class="sf" x="410" y="100" font-size="15" text-anchor="middle" fill="#6E6E73">— Kent Beck</text></g><g class="q5"><text class="sf" x="410" y="62" font-size="22" font-weight="600" letter-spacing="-0.3" text-anchor="middle" fill="#1D1D1F">“Programs must be written for people to read.”</text><text class="sf" x="410" y="100" font-size="15" text-anchor="middle" fill="#6E6E73">— Harold Abelson</text></g>
+</svg>
