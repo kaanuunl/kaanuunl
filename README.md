@@ -107,6 +107,10 @@
 | --- | --- | --- |
 | [**VeryGoodOpenSource/very_good_cli**](https://github.com/VeryGoodOpenSource/very_good_cli) | [Document web-only apps and web builds for the Core template](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1881) | Dec 2026 |
 | [**mxsm/rocketmq-rust**](https://github.com/mxsm/rocketmq-rust) | [Clarify when `copied_read_slice` accepts a short slice](https://github.com/mxsm/rocketmq-rust/pull/15195) | Dec 2026 |
+| [**mxsm/rocketmq-rust**](https://github.com/mxsm/rocketmq-rust) | [Document when the telemetry queue returns `LockUnavailable`](https://github.com/mxsm/rocketmq-rust/pull/15194) | Dec 2026 |
+| [**DRYTRIX/TimeTracker**](https://github.com/DRYTRIX/TimeTracker) | [Translate the API token create dialog](https://github.com/DRYTRIX/TimeTracker/pull/1098) | Dec 2026 |
+| [**mannietech15/system-design-mastery**](https://github.com/mannietech15/system-design-mastery) | [Read higher `traceparent` versions instead of starting a new trace](https://github.com/mannietech15/system-design-mastery/pull/230) | Dec 2026 |
+| [**mannietech15/system-design-mastery**](https://github.com/mannietech15/system-design-mastery) | [Accept any case of http(s) and refuse a link with no host](https://github.com/mannietech15/system-design-mastery/pull/231) | Dec 2026 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-analytics-dark.svg" />
