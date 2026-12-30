@@ -98,6 +98,7 @@
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [**OldGrowtopia**](https://github.com/kaanuunl/OldGrowtopia) | A community-made Growtopia private server with its own website, player panel and Discord bot | TypeScript, C++, Next.js, MariaDB |
+| [**WhyBlurry**](https://github.com/kaanuunl/WhyBlurry) | A macOS menu bar app that tells you why text looks blurry on an external monitor, and fixes it | Swift, SwiftUI |
 | [**NetPulse**](https://github.com/kaanuunl/NetPulse) | Per-application network monitor for Windows: see which program uses your internet and how much | Python, JavaScript, HTML |
 | [**MacCare**](https://github.com/kaanuunl/MacCare) | A lightweight native macOS system monitor and maintenance tool | Swift, SwiftUI |
 | [**BrewApp**](https://github.com/kaanuunl/BrewApp) | A practical companion for brewing better coffee at home | Flutter, Dart |
