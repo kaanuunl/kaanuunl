@@ -52,30 +52,30 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Ccpp%2Cc%2Cpython%2Cswift%2Cdart%2Chtml%2Ccss&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Ccpp%2Cc%2Cpython%2Cswift%2Cdart%2Chtml%2Ccss&theme=light" alt="TypeScript, JavaScript, C++, C, Python, Swift, Dart, HTML, CSS" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Ccpp%2Cc%2Cpython%2Cswift%2Cdart%2Chtml%2Ccss%2Cbash%2Clatex&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Ccpp%2Cc%2Cpython%2Cswift%2Cdart%2Chtml%2Ccss%2Cbash%2Clatex&theme=light" alt="TypeScript, JavaScript, C++, C, Python, Swift, Dart, HTML, CSS, Bash, LaTeX" />
   </picture>
 </p>
 
 <p align="center">
-  <sub><b>WEB</b></sub>
+  <sub><b>WEB &amp; TESTING</b></sub>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs%2Creact%2Ctailwind%2Cnodejs%2Cprisma&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=nextjs%2Creact%2Ctailwind%2Cnodejs%2Cprisma&theme=light" alt="Next.js, React, Tailwind CSS, Node.js, Prisma" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs%2Creact%2Ctailwind%2Cnodejs%2Cprisma%2Cvitest%2Cjest&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=nextjs%2Creact%2Ctailwind%2Cnodejs%2Cprisma%2Cvitest%2Cjest&theme=light" alt="Next.js, React, Tailwind CSS, Node.js, Prisma, Vitest, Jest" />
   </picture>
 </p>
 
 <p align="center">
-  <sub><b>APPS</b></sub>
+  <sub><b>APPS, GAMES &amp; HARDWARE</b></sub>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter%2Capple%2Cdiscordjs&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=flutter%2Capple%2Cdiscordjs&theme=light" alt="Flutter, Apple platforms, discord.js" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter%2Capple%2Cgodot%2Carduino%2Cdiscordjs&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=flutter%2Capple%2Cgodot%2Carduino%2Cdiscordjs&theme=light" alt="Flutter, Apple platforms, Godot, Arduino, discord.js" />
   </picture>
 </p>
 
@@ -85,8 +85,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=sqlite%2Cdocker%2Clinux%2Cgit%2Cgithub&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=sqlite%2Cdocker%2Clinux%2Cgit%2Cgithub&theme=light" alt="SQLite, Docker, Linux, Git, GitHub" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Csupabase%2Cmysql%2Csqlite%2Cdocker%2Clinux%2Cgit%2Cgithub%2Cgithubactions&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=postgres%2Csupabase%2Cmysql%2Csqlite%2Cdocker%2Clinux%2Cgit%2Cgithub%2Cgithubactions&theme=light" alt="PostgreSQL, Supabase, MySQL, SQLite, Docker, Linux, Git, GitHub, GitHub Actions" />
   </picture>
 </p>
 
