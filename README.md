@@ -123,8 +123,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kaanuunl&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=E6EDF3&text_color=8B949E&icon_color=8B949E" />
-    <img src="https://github-readme-stats.vercel.app/api?username=kaanuunl&show_icons=true&hide_rank=true&hide_border=true&bg_color=00000000&title_color=1D1D1F&text_color=6E6E73&icon_color=6E6E73" height="180" alt="GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kaanuunl/kaanuunl/output/stats-dark.svg" />
+    <img src="https://raw.githubusercontent.com/kaanuunl/kaanuunl/output/stats-light.svg" height="180" alt="GitHub stats" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kaanuunl/kaanuunl/output/languages-dark.svg" />
