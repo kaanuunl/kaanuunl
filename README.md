@@ -17,6 +17,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=8B949E&center=true&vCenter=true&multiline=true&width=820&height=56&lines=Currently+pursuing+my+BSc+in+Software+Engineering+at+Arizona+State+University%2C;building+a+strong+academic+and+technical+foundation+in+software+engineering." alt="Currently pursuing my BSc in Software Engineering at Arizona State University, building a strong academic and technical foundation in software engineering." />
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kaanuunl&label=Profile+views&color=6E6E73&style=for-the-badge" alt="Profile views" />
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-connect-dark.svg" />
   <img src="assets/h-connect-light.svg" width="100%" alt="Connect with me" />
