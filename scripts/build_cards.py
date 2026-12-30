@@ -2,13 +2,14 @@
 """Builds the monochrome, animated cards used in the profile README.
 
 Writes into assets/, one file per GitHub theme (-dark / -light):
+  stats-*.svg          pull requests, answers, issues, commits and stars
   languages-*.svg      share of code per language across public repositories
   contributions-*.svg  last year's contribution calendar
   quotes-*.svg         a few developer quotes that cross-fade in a loop
 
-Only the Python standard library is used. Public data only: the REST API for
-repositories and the public contributions page for the calendar. Set
-GITHUB_TOKEN to raise the API rate limit (the daily workflow does).
+Only the Python standard library is used. Public data only: the API for
+repositories and stats, and the public contributions page for the calendar.
+The stats need GITHUB_TOKEN, which the daily workflow sets.
 """
 
 import html
@@ -55,6 +56,37 @@ def fetch(url, accept="application/vnd.github+json"):
         return r.read().decode("utf-8")
 
 
+def stats():
+    query = """query($login: String!) {
+      user(login: $login) {
+        merged: pullRequests(states: MERGED) { totalCount }
+        contributed: repositoriesContributedTo(contributionTypes: [COMMIT, PULL_REQUEST, ISSUE, PULL_REQUEST_REVIEW]) { totalCount }
+        answers: repositoryDiscussionComments(onlyAnswers: true) { totalCount }
+        issues { totalCount }
+        year: contributionsCollection { totalCommitContributions }
+        repositories(first: 100, ownerAffiliations: OWNER, privacy: PUBLIC, isFork: false) { nodes { stargazerCount } }
+      }
+    }"""
+    request = urllib.request.Request(
+        "https://api.github.com/graphql",
+        data=json.dumps({"query": query, "variables": {"login": USER}}).encode(),
+        headers={"User-Agent": "profile-cards", "Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}"},
+    )
+    with urllib.request.urlopen(request, timeout=30) as r:
+        reply = json.loads(r.read())
+    if reply.get("errors"):
+        raise RuntimeError(reply["errors"])
+    user = reply["data"]["user"]
+    return [
+        ("Pull requests merged", user["merged"]["totalCount"]),
+        ("Repositories contributed to", user["contributed"]["totalCount"]),
+        ("Accepted answers", user["answers"]["totalCount"]),
+        ("Issues opened", user["issues"]["totalCount"]),
+        ("Commits in the last year", user["year"]["totalCommitContributions"]),
+        ("Stars earned", sum(repo["stargazerCount"] for repo in user["repositories"]["nodes"])),
+    ]
+
+
 def languages():
     repos = json.loads(fetch(f"https://api.github.com/users/{USER}/repos?per_page=100&type=owner"))
     total = {}
@@ -92,6 +124,25 @@ def style(extra=""):
     @keyframes pop {{ from {{ opacity: 0; }} to {{ opacity: 1; }} }}{extra}
     @media (prefers-reduced-motion: reduce) {{ * {{ animation: none !important; opacity: 1 !important; transform: none !important; }} }}
   </style>"""
+
+
+def stats_card(t, rows):
+    w, h = 400, 230
+    body = []
+    for i, (label, value) in enumerate(rows):
+        y = 74 + i * 25
+        body.append(f"""
+  <g style="opacity:0;animation:rise 0.9s {EASE} {0.35 + i * 0.08:.2f}s forwards">
+    <text class="sf" x="24" y="{y}" font-size="15" font-weight="500" fill="{t['text']}">{html.escape(label)}</text>
+    <text class="sf" x="376" y="{y}" font-size="15" font-weight="600" text-anchor="end" fill="{t['bar']}">{value:,}</text>
+  </g>""")
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="GitHub stats">
+  <title>GitHub stats</title>
+  {style()}
+  <text class="sf" x="24" y="38" font-size="20" font-weight="700" letter-spacing="-0.4" fill="{t['text']}"
+    style="opacity:0;animation:rise 0.9s {EASE} 0.15s forwards">GitHub stats</text>{''.join(body)}
+</svg>
+"""
 
 
 def languages_card(t, langs):
@@ -210,15 +261,19 @@ def quotes_card(t):
 
 
 def main():
+    numbers = stats()
     langs = languages()
     days = contributions()
     for mode, t in THEMES.items():
+        with open(os.path.join(OUT, f"stats-{mode}.svg"), "w") as f:
+            f.write(stats_card(t, numbers))
         with open(os.path.join(OUT, f"languages-{mode}.svg"), "w") as f:
             f.write(languages_card(t, langs))
         with open(os.path.join(OUT, f"contributions-{mode}.svg"), "w") as f:
             f.write(contributions_card(t, days))
         with open(os.path.join(OUT, f"quotes-{mode}.svg"), "w") as f:
             f.write(quotes_card(t))
+    print("stats:", ", ".join(f"{label} {value}" for label, value in numbers))
     print("languages:", ", ".join(f"{l} {p:.1f}%" for l, p in langs))
     print("days:", len(days), "contributions:", sum(c for *_, c in days))
 

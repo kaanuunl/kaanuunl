@@ -26,7 +26,7 @@ jobs:
         run: |
           cards="$RUNNER_TEMP/cards"
           mkdir -p "$cards"
-          cp assets/languages-*.svg assets/contributions-*.svg assets/quotes-*.svg "$cards/"
+          cp assets/stats-*.svg assets/languages-*.svg assets/contributions-*.svg assets/quotes-*.svg "$cards/"
           git reset --hard -q
           git switch --orphan output
           cp "$cards"/*.svg .
