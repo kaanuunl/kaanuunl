@@ -109,12 +109,20 @@
 
 | Project | Contribution | Merged |
 | --- | --- | --- |
-| [**VeryGoodOpenSource/very_good_cli**](https://github.com/VeryGoodOpenSource/very_good_cli) | [Document web-only apps and web builds for the Core template](https://github.com/VeryGoodOpenSource/very_good_cli/pull/1881) | Dec 2026 |
-| [**mxsm/rocketmq-rust**](https://github.com/mxsm/rocketmq-rust) | [Clarify when `copied_read_slice` accepts a short slice](https://github.com/mxsm/rocketmq-rust/pull/15195) | Dec 2026 |
-| [**mxsm/rocketmq-rust**](https://github.com/mxsm/rocketmq-rust) | [Document when the telemetry queue returns `LockUnavailable`](https://github.com/mxsm/rocketmq-rust/pull/15194) | Dec 2026 |
-| [**DRYTRIX/TimeTracker**](https://github.com/DRYTRIX/TimeTracker) | [Translate the API token create dialog](https://github.com/DRYTRIX/TimeTracker/pull/1098) | Dec 2026 |
-| [**mannietech15/system-design-mastery**](https://github.com/mannietech15/system-design-mastery) | [Read higher `traceparent` versions instead of starting a new trace](https://github.com/mannietech15/system-design-mastery/pull/230) | Dec 2026 |
-| [**mannietech15/system-design-mastery**](https://github.com/mannietech15/system-design-mastery) | [Accept any case of http(s) and refuse a link with no host](https://github.com/mannietech15/system-design-mastery/pull/231) | Dec 2026 |
+| [**pytorch/tensordict**](https://github.com/pytorch/tensordict) | [Keep the lock of a `TensorDictParams` after `module.to()` and `.double()`](https://github.com/pytorch/tensordict/pull/3936) | Dec 2026 |
+| [**pytorch/tensordict**](https://github.com/pytorch/tensordict) | [Copy to a temporary store when cloning a zarr `PersistentTensorDict`](https://github.com/pytorch/tensordict/pull/3935) | Dec 2026 |
+| [**opencloud-eu/opencloud**](https://github.com/opencloud-eu/opencloud) | [Don't overwrite a newer file version when Collabora saves](https://github.com/opencloud-eu/opencloud/pull/4425) | Dec 2026 |
+| [**opencloud-eu/opencloud**](https://github.com/opencloud-eu/opencloud) | [Apply the shared gRPC TLS settings in sharing and notifications](https://github.com/opencloud-eu/opencloud/pull/4424) | Dec 2026 |
+| [**unovue/reka-ui**](https://github.com/unovue/reka-ui) | [Make popovers and tooltips follow their trigger when it is swapped](https://github.com/unovue/reka-ui/pull/3670) | Dec 2026 |
+| [**project-zot/zot**](https://github.com/project-zot/zot) | [Accept a unix socket from systemd socket activation](https://github.com/project-zot/zot/pull/4891) | Dec 2026 |
+| [**koordinator-sh/koordinator**](https://github.com/koordinator-sh/koordinator) | [Fix a data race on gang init state in the scheduler](https://github.com/koordinator-sh/koordinator/pull/3299) | Dec 2026 |
+| [**Zaneham/Booth**](https://github.com/Zaneham/Booth) | [Make `ptr - n` step back whole elements in the Triton frontend](https://github.com/Zaneham/Booth/pull/241) | Dec 2026 |
+| [**dmellok/tesserae**](https://github.com/dmellok/tesserae) | [Show how often a TRMNL display wakes instead of "stays on"](https://github.com/dmellok/tesserae/pull/794) | Dec 2026 |
+| [**giovi321/smalltv-mod**](https://github.com/giovi321/smalltv-mod) | [Accept only six hex digits as a colour](https://github.com/giovi321/smalltv-mod/pull/247) | Dec 2026 |
+
+<p align="center">
+  <a href="https://github.com/search?q=author%3Akaanuunl+is%3Apr+is%3Amerged+-user%3Akaanuunl&type=pullrequests">All merged pull requests</a>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/h-analytics-dark.svg" />
