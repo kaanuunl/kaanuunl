@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 230" width="400" height="230" role="img" aria-label="GitHub stats">
+  <title>GitHub stats</title>
+  <style>
+    .sf { font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes pop { from { opacity: 0; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; transform: none !important; } }
+  </style>
+  <text class="sf" x="24" y="38" font-size="20" font-weight="700" letter-spacing="-0.4" fill="#E6EDF3"
+    style="opacity:0;animation:rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.15s forwards">GitHub stats</text>
+  <g style="opacity:0;animation:rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.35s forwards">
+    <text class="sf" x="24" y="74" font-size="15" font-weight="500" fill="#E6EDF3">Pull requests merged</text>
+    <text class="sf" x="376" y="74" font-size="15" font-weight="600" text-anchor="end" fill="#C9D1D9">28</text>
+  </g>
+  <g style="opacity:0;animation:rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.43s forwards">
+    <text class="sf" x="24" y="99" font-size="15" font-weight="500" fill="#E6EDF3">Repositories contributed to</text>
+    <text class="sf" x="376" y="99" font-size="15" font-weight="600" text-anchor="end" fill="#C9D1D9">29</text>
+  </g>
+  <g style="opacity:0;animation:rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.51s forwards">
+    <text class="sf" x="24" y="124" font-size="15" font-weight="500" fill="#E6EDF3">Accepted answers</text>
+    <text class="sf" x="376" y="124" font-size="15" font-weight="600" text-anchor="end" fill="#C9D1D9">11</text>
+  </g>
+  <g style="opacity:0;animation:rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.59s forwards">
+    <text class="sf" x="24" y="149" font-size="15" font-weight="500" fill="#E6EDF3">Issues opened</text>
+    <text class="sf" x="376" y="149" font-size="15" font-weight="600" text-anchor="end" fill="#C9D1D9">4</text>
+  </g>
+  <g style="opacity:0;animation:rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.67s forwards">
+    <text class="sf" x="24" y="174" font-size="15" font-weight="500" fill="#E6EDF3">Commits in the last year</text>
+    <text class="sf" x="376" y="174" font-size="15" font-weight="600" text-anchor="end" fill="#C9D1D9">82</text>
+  </g>
+  <g style="opacity:0;animation:rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.75s forwards">
+    <text class="sf" x="24" y="199" font-size="15" font-weight="500" fill="#E6EDF3">Stars earned</text>
+    <text class="sf" x="376" y="199" font-size="15" font-weight="600" text-anchor="end" fill="#C9D1D9">11</text>
+  </g>
+</svg>
